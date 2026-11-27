@@ -2,7 +2,7 @@
 
 Website of **METHAB — Methane and habitability: microbial insights from extreme terrestrial environments and planetary analogs**, a project funded by INAF and carried out by CNR, Parthenope University of Naples and INAF (June 2026 – May 2028).
 
-🌐 **https://microecolab.github.io/METHAB/**
+🌐 **https://methab.irsa.cnr.it/**
 
 ## Credits
 
